@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учёт расходов</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Учёт расходов</h1>
+    <form id="form">
+      <label>Расход <input name="name" maxlength="70" required></label>
+      <label>Сумма, ₽ <input name="amount" type="number" min="0.01" step="0.01" max="1000000000" required></label>
+      <button>Добавить</button>
+    </form>
+    <h2>Итого <output id="total"></output></h2>
+    <p id="empty">Список пуст</p>
+    <ul id="expenses"></ul>
+  </main>
+</body>
+</html>
